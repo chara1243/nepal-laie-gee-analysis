@@ -1,0 +1,30 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Large GIS outputs (do not commit)
+*.tif
+*.tiff
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.gpkg
+*.geojson
+*.zip
+outputs/*
+!outputs/.gitkeep
+
+# Python / Jupyter (if added later)
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+
+# Logs
+*.log
