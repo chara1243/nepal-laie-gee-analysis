@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Nepal LAIe GEE Analysis: Google Earth Engine workflow for Leaf Area Index mapping and district-level analysis of Nepal"
+type: software
+authors:
+  - family-names: "Bhattarai"
+    given-names: "Charan"
+    alias: "chara1243"
+repository-code: "https://github.com/chara1243/nepal-laie-gee-analysis"
+url: "https://github.com/chara1243/nepal-laie-gee-analysis"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-12"
+keywords:
+  - Google Earth Engine
+  - Leaf Area Index
+  - LAIe
+  - Remote Sensing
+  - Nepal
+  - Vegetation Monitoring
