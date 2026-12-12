@@ -2,6 +2,11 @@
 
 Google Earth Engine (GEE) workflow for mapping and analysing **effective Leaf Area Index (LAIe)** across Nepal, with district-level statistics, temporal trends, change detection and elevation-zone summaries.
 
+![Google Earth Engine](https://shields.io)
+![Remote Sensing](https://shields.io)
+![GIS](https://shields.io)
+![Region](https://shields.io)
+
 **Author:** Charan Bhattarai ([@chara1243](https://github.com/chara1243)), 2026
 
 ## Features
